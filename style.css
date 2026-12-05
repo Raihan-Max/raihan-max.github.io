@@ -35,10 +35,10 @@ a:hover { text-decoration: underline; }
     border: none;
     box-shadow: none;
 }
-.profile-contact { background: #171717; color: #fff; padding: 9px 10px; font-size: 13px; overflow-wrap: anywhere; }
+.profile-contact { background: #ebedf0; color: #344052; padding: 9px 10px; font-size: 13px; overflow-wrap: anywhere; }
 .profile-contact p { margin: 0 0 4px; }
 .profile-contact p:last-child { margin-bottom: 0; }
-.profile-contact a { color: #fff; }
+.profile-contact a { color: #344052; }
 .photo[hidden] { display: none; }
 
 /* Navigation */
