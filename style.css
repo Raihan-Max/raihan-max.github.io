@@ -88,3 +88,8 @@ footer { padding: 20px 0; color: #777777; font-size: 13px; text-align: center; }
     h3 { font-size: 16px; }
     body { font-size: 14px; }
 }
+
+/* Enforce circular cropping of both photograph and placeholder */
+.photo { aspect-ratio: 1 / 1; border-radius: 50% !important; overflow: hidden !important; clip-path: circle(50% at 50% 50%); }
+.photo img, .photo .placeholder { border-radius: 50% !important; clip-path: circle(50% at 50% 50%); }
+.photo img { object-fit: cover; object-position: center; }
