@@ -1,1 +1,2 @@
-# raihan-max.github.io
+# Academic portfolio
+Upload index.html and style.css to the root of raihan-max.github.io. Enable GitHub Pages from Settings > Pages > Deploy from a branch > main > / (root). Add your own profile.jpg. Edit index.html to replace placeholders, verify all personal details, and add publication links. For a CV, add cv.pdf and uncomment its link. All content in this public repository is public; remove private details from your CV before uploading.
