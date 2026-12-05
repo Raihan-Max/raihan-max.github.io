@@ -4,17 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Md. Raihan Al Masud | Academic Portfolio</title>
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
     <aside class="sidebar">
         <div class="profile">
-            <div class="photo" style="border-radius:50%;overflow:hidden;aspect-ratio:1/1;clip-path:circle(50%);">
-                <svg class="placeholder" viewBox="0 0 150 150" aria-hidden="true">
-                    <circle cx="75" cy="49" r="28"/>
-                    <path d="M23 150 V125 A52 48 0 0 1 127 125 V150 Z"/>
-                </svg>
-                <img src="profile.jpg" style="border-radius:50%;object-fit:cover;clip-path:circle(50%);" alt="Profile photograph" onerror="this.style.display='none'">
+            <div class="photo">
+                <img src="profile.png" alt="Profile photograph" onerror="if (!this.dataset.fallback) { this.dataset.fallback = '1'; this.src = 'profile.jpg'; } else { this.parentElement.hidden = true; }">
             </div>
             <p class="location">Montréal, Canada</p>
         </div>
