@@ -13,17 +13,17 @@ a:hover { text-decoration: underline; }
     width: 250px;
     height: 100vh;
     background-color: #ebedf0;
-    padding: 25px 10px;
+    padding: 0;
     overflow-y: auto;
     border-right: 1px solid #dfe2e6;
 }
 
 /* Frameless profile photograph */
-.profile { text-align: center; margin-bottom: 22px; }
+.profile { margin-bottom: 18px; }
 .photo {
-    width: 140px;
+    width: 100%;
     max-width: 100%;
-    margin: 0 auto 12px;
+    margin: 0;
     background: transparent;
 }
 .photo img {
@@ -35,10 +35,14 @@ a:hover { text-decoration: underline; }
     border: none;
     box-shadow: none;
 }
-.location { color: #344052; font-size: 14px; margin-top: 10px; }
+.profile-contact { background: #171717; color: #fff; padding: 9px 10px; font-size: 13px; overflow-wrap: anywhere; }
+.profile-contact p { margin: 0 0 4px; }
+.profile-contact p:last-child { margin-bottom: 0; }
+.profile-contact a { color: #fff; }
+.photo[hidden] { display: none; }
 
 /* Navigation */
-.navigation { display: flex; flex-direction: column; gap: 2px; }
+.navigation { padding: 0 10px 15px; display: flex; flex-direction: column; gap: 2px; }
 .navigation a { display: block; padding: 8px 16px; color: #35485a; font-size: 15px; border-radius: 4px; transition: background-color 0.2s; }
 .navigation a:hover { background-color: #dce1e7; text-decoration: none; }
 .navigation a.active { background-color: #244667; color: #ffffff; }
@@ -81,8 +85,8 @@ footer { padding: 20px 0; color: #777777; font-size: 13px; text-align: center; }
 
 /* Mobile and tablet layout */
 @media screen and (max-width: 768px) {
-    .sidebar { position: relative; width: 100%; height: auto; padding: 20px 15px; border-right: none; border-bottom: 1px solid #dfe2e6; }
-    .photo { width: 130px; }
+    .sidebar { position: relative; width: 100%; height: auto; padding: 0; border-right: none; border-bottom: 1px solid #dfe2e6; }
+    .profile { max-width: 250px; margin: 0 auto 15px; }
     .profile { margin-bottom: 15px; }
     .navigation { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 5px; }
     .navigation a { font-size: 13px; padding: 7px 10px; }
